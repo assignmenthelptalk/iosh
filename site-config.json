@@ -1,0 +1,306 @@
+{
+  "meta": {
+    "siteTitle": "IOSH Assignment Help | Managing Safely Project Support",
+    "siteDescription": "Professional IOSH Managing Safely project help. Risk assessment reports, hazard identification, workplace inspection guidance. Trusted by 3,000+ candidates.",
+    "siteUrl": "https://iosh-assignment-help.co.uk",
+    "faviconPath": "/favicon.ico",
+    "googleFontsUrl": "https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+  },
+  "colors": {
+    "primary": "#064E3B",
+    "primaryDark": "#022C22",
+    "accent": "#FBBF24",
+    "accentDark": "#F59E0B",
+    "accentLight": "#FEF3C7",
+    "gold": "#FBBF24",
+    "goldDark": "#F59E0B",
+    "textBase": "#1A1A2E",
+    "textMuted": "#6B7280",
+    "bgWhite": "#FFFFFF",
+    "bgLight": "#F3F4F6",
+    "bgDark": "#064E3B",
+    "borderLight": "#E5E7EB",
+    "starColor": "#F59E0B",
+    "white": "#FFFFFF"
+  },
+  "typography": {
+    "fontFamily": "'Inter', sans-serif"
+  },
+  "header": {
+    "logoText": "IOSH Help",
+    "logoHref": "/",
+    "navLinks": [
+      { "label": "Services",     "href": "#services" },
+      { "label": "About",        "href": "#about" },
+      { "label": "How It Works", "href": "#how-it-works" },
+      { "label": "FAQ",          "href": "#faq" }
+    ],
+    "ctaButton": { "label": "Get Help Now", "href": "#contact" }
+  },
+  "hero": {
+    "headingLine1": "Expert",
+    "headingHighlight": "IOSH Assignment Help",
+    "headingLine3": "From Certified Professionals",
+    "subtext": "Struggling with your IOSH Managing Safely project or risk assessment report? Our certified health and safety professionals deliver expert guidance aligned to IOSH marking criteria.",
+    "primaryCta": { "label": "Get Your Project Done", "href": "#contact" },
+    "secondaryCta": { "label": "See how it works", "href": "#how-it-works" },
+    "badges": [
+      { "icon": "✓", "text": "100% Plagiarism Free" },
+      { "icon": "✓", "text": "On-Time Delivery" },
+      { "icon": "✓", "text": "Certified IOSH Writers" },
+      { "icon": "✓", "text": "Free Revisions" },
+      { "icon": "✓", "text": "Confidential & Secure" }
+    ]
+  },
+  "stats": [
+    { "icon": "🦺", "value": "3,000+", "label": "Projects Completed" },
+    { "icon": "⭐", "value": "4.8/5",  "label": "Average Rating" },
+    { "icon": "📅", "value": "99%",    "label": "Pass Rate" },
+    { "icon": "🏆", "value": "10+",    "label": "Years Experience" }
+  ],
+  "about": {
+    "sectionId": "about",
+    "heading": "Why Candidates Trust Our IOSH Assignment Help",
+    "paragraphs": [
+      "We specialise exclusively in IOSH (Institution of Occupational Safety and Health) qualifications, with a dedicated team of certified health and safety professionals who have direct experience with the IOSH Managing Safely project marking criteria, risk assessment methodology, and hazard identification standards.",
+      "From IOSH Managing Safely through to Working Safely and Leading Safely, our writers understand how IOSH assessment works in practice — what the marking team expects at each scoring level, how to structure a workplace inspection report, and how to write control measures that earn maximum marks."
+    ],
+    "highlights": [
+      "IOSH-specialist certified writers",
+      "Aligned to official IOSH marking criteria",
+      "Real-workplace risk assessment methodology",
+      "Turnitin originality report included"
+    ],
+    "imagePlaceholderAlt": "IOSH Assignment Help illustration"
+  },
+  "qualifications": {
+    "sectionId": "services",
+    "heading": "IOSH Services We Cover",
+    "subheading": "Expert project support across all IOSH Managing Safely assessment components.",
+    "cards": [
+      {
+        "icon": "🎓",
+        "title": "IOSH Assignment Help",
+        "description": "Expert guidance for IOSH Managing Safely candidates — project structure, risk assessment methodology, hazard identification, control measures, and action plan writing aligned to IOSH marking criteria.",
+        "href": "/iosh-assignment-help/"
+      },
+      {
+        "icon": "🦺",
+        "title": "IOSH Managing Safely Project Help",
+        "description": "Comprehensive support for the IOSH Managing Safely project — from workplace inspection planning through to final report writing, scoring strategy, and submission preparation.",
+        "href": "/iosh-managing-safely-project-help/"
+      },
+      {
+        "icon": "📊",
+        "title": "IOSH Managing Safely Risk Assessment Help",
+        "description": "Specialist guidance on applying the IOSH likelihood and severity matrix, calculating risk ratings, identifying suitable control measures, and presenting a compliant risk assessment report.",
+        "href": "/iosh-managing-safely-risk-assessment-help/"
+      },
+      {
+        "icon": "🔍",
+        "title": "IOSH Managing Safely Hazard Identification Help",
+        "description": "Expert support for identifying and classifying workplace hazards — how many to include, how to categorise them, and how to connect each hazard to a robust risk assessment.",
+        "href": "/iosh-managing-safely-hazard-identification-help/"
+      },
+      {
+        "icon": "📋",
+        "title": "IOSH Managing Safely Project Action Plan Help",
+        "description": "Guidance on writing the action plan section of your IOSH Managing Safely project — converting recommended controls into SMART, costed, prioritised actions that satisfy the marking criteria.",
+        "href": "/iosh-managing-safely-project-action-plan-help/"
+      }
+    ]
+  },
+  "features": {
+    "heading": "What's Included in Every Order",
+    "cards": [
+      {
+        "icon": "📝",
+        "title": "Custom Written Content",
+        "description": "Every project is written from scratch to your brief, workplace context, and word count."
+      },
+      {
+        "icon": "🔍",
+        "title": "Plagiarism Report",
+        "description": "Turnitin originality report included with every submission."
+      },
+      {
+        "icon": "📚",
+        "title": "Full Harvard Referencing",
+        "description": "Properly formatted reference list and in-text citations per IOSH assessment requirements."
+      },
+      {
+        "icon": "✏️",
+        "title": "Unlimited Revisions",
+        "description": "Not satisfied? We revise until the work meets your expectations."
+      },
+      {
+        "icon": "🔒",
+        "title": "Strict Confidentiality",
+        "description": "Your identity and order details are never shared with third parties."
+      },
+      {
+        "icon": "⚡",
+        "title": "Express Delivery",
+        "description": "Need it fast? We offer 24-hour turnaround for urgent projects."
+      }
+    ]
+  },
+  "whyChooseUs": {
+    "heading": "Why Choose Us Over Others",
+    "items": [
+      {
+        "icon": "🎯",
+        "title": "IOSH Specialists",
+        "description": "Unlike generic services, we focus solely on IOSH qualifications and understand exactly what the Managing Safely project marking team expects."
+      },
+      {
+        "icon": "👨‍🏫",
+        "title": "Certified Writers",
+        "description": "All writers hold IOSH or equivalent health and safety credentials with real-world risk management experience across multiple industries."
+      },
+      {
+        "icon": "💬",
+        "title": "Direct Communication",
+        "description": "Message your writer directly via our platform throughout the project."
+      },
+      {
+        "icon": "💰",
+        "title": "Transparent Pricing",
+        "description": "Fixed prices published upfront. No hidden fees, ever."
+      }
+    ]
+  },
+  "testimonials": {
+    "heading": "What Our Candidates Say",
+    "items": [
+      {
+        "stars": 5,
+        "quote": "Passed my IOSH Managing Safely project with 52/60. The risk assessment section was outstanding — my assessor highlighted it as the strongest part of my submission.",
+        "name": "Dave R.",
+        "course": "IOSH Managing Safely"
+      },
+      {
+        "stars": 5,
+        "quote": "The hazard identification guidance was exactly what I needed. Clear, methodical, and perfectly aligned to what IOSH wants. Delivered two days early.",
+        "name": "Claire B.",
+        "course": "IOSH Managing Safely"
+      },
+      {
+        "stars": 5,
+        "quote": "My action plan went from a referral risk to a high-scoring section. The writer understood the marking criteria in real depth. Highly recommend.",
+        "name": "Tariq M.",
+        "course": "IOSH Managing Safely"
+      }
+    ]
+  },
+  "howItWorks": {
+    "sectionId": "how-it-works",
+    "heading": "How It Works",
+    "subheading": "Four simple steps from brief to submitted project.",
+    "steps": [
+      {
+        "number": "01",
+        "title": "Submit Your Brief",
+        "description": "Share your workplace context, project brief, word count, and deadline."
+      },
+      {
+        "number": "02",
+        "title": "Get Matched",
+        "description": "We assign your order to a certified IOSH specialist within 30 minutes."
+      },
+      {
+        "number": "03",
+        "title": "Track Progress",
+        "description": "Monitor your project in real-time and message your writer directly."
+      },
+      {
+        "number": "04",
+        "title": "Download & Submit",
+        "description": "Receive your completed, plagiarism-checked project before your deadline."
+      }
+    ]
+  },
+  "faq": {
+    "sectionId": "faq",
+    "heading": "Frequently Asked Questions",
+    "items": [
+      {
+        "question": "Is this service specific to IOSH qualifications?",
+        "answer": "Yes. We specialise exclusively in IOSH (Institution of Occupational Safety and Health) qualifications. Our writers are selected for their specific knowledge of IOSH units, marking criteria, and project scoring — not generic academic writing."
+      },
+      {
+        "question": "Will my project be plagiarism free?",
+        "answer": "Every project is written from scratch and run through Turnitin before delivery. You receive a copy of the originality report alongside your completed work."
+      },
+      {
+        "question": "How quickly can you complete my project?",
+        "answer": "Standard turnaround is 5–7 days. For urgent orders we offer 24-hour and 48-hour expedited delivery at an additional cost. Contact us to confirm availability for your deadline."
+      },
+      {
+        "question": "What if I'm not happy with the work?",
+        "answer": "We offer unlimited free revisions within 14 days of delivery. If we cannot meet your requirements after multiple revisions, we offer a full refund — no questions asked."
+      },
+      {
+        "question": "Is my information kept confidential?",
+        "answer": "Absolutely. We never share your personal information or order details with any third party. Payments are processed through secure, encrypted channels."
+      },
+      {
+        "question": "What is the IOSH Managing Safely project marking criteria?",
+        "answer": "The IOSH Managing Safely project is marked out of 60 points (pass mark: 36/60 — 60%). Marks are awarded across hazard identification, risk assessment quality, control measures, and management recommendations. Our experts are familiar with exactly what the marking team looks for at each level."
+      },
+      {
+        "question": "Can I use my own workplace for the IOSH Managing Safely project?",
+        "answer": "Yes. The IOSH Managing Safely project requires a real workplace inspection. You can use your own employer's premises, a relative's workplace, or any accessible workplace environment. Our team will guide you through what to observe and document."
+      },
+      {
+        "question": "Which IOSH qualifications do you support?",
+        "answer": "We support Managing Safely, Working Safely, and Leading Safely across all IOSH qualification pathways. Our primary focus is the IOSH Managing Safely project, which is the world's most widely taken health and safety qualification."
+      }
+    ]
+  },
+  "mission": {
+    "heading": "Our Mission",
+    "text": "To help health and safety professionals complete their IOSH qualifications with confidence — providing expert project guidance grounded in real-world risk management practice."
+  },
+  "finalCta": {
+    "heading": "Ready to Pass Your IOSH Managing Safely Project?",
+    "subtext": "Join 3,000+ IOSH candidates who've submitted outstanding risk assessment reports with our certified H&S expert support. Get started in under 2 minutes.",
+    "button": {
+      "label": "Start Your Order Today",
+      "href": "#contact"
+    }
+  },
+  "footer": {
+    "logoText": "IOSH Help",
+    "description": "The UK's specialist in IOSH Managing Safely project support. Trusted by 3,000+ candidates from across all industries since 2015.",
+    "columns": [
+      {
+        "heading": "Quick Links",
+        "links": [
+          { "label": "Services",     "href": "#services" },
+          { "label": "About Us",     "href": "#about" },
+          { "label": "How It Works", "href": "#how-it-works" },
+          { "label": "FAQ",          "href": "#faq" }
+        ]
+      },
+      {
+        "heading": "IOSH Services",
+        "links": [
+          { "label": "IOSH Assignment Help",              "href": "/iosh-assignment-help/" },
+          { "label": "IOSH Managing Safely Project Help", "href": "/iosh-managing-safely-project-help/" },
+          { "label": "IOSH Risk Assessment Help",         "href": "/iosh-managing-safely-risk-assessment-help/" },
+          { "label": "IOSH Hazard Identification Help",   "href": "/iosh-managing-safely-hazard-identification-help/" },
+          { "label": "IOSH Action Plan Help",             "href": "/iosh-managing-safely-project-action-plan-help/" }
+        ]
+      },
+      {
+        "heading": "Contact",
+        "links": [
+          { "label": "support@iosh-help.co.uk", "href": "mailto:support@iosh-help.co.uk" },
+          { "label": "WhatsApp Us",              "href": "https://wa.me/447916696894" }
+        ]
+      }
+    ],
+    "copyright": "© 2026 IOSH Assignment Help. All rights reserved."
+  }
+}
